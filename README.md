@@ -1,7 +1,5 @@
 UCI Heart Disease Modeling
 
-Project Overview
-Exploring and preprocessing clinical data to predict the presence of heart disease.
 
 ## Week 1: Data Fetching and Exploratory Data Analysis (EDA)
 
