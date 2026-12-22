@@ -1,6 +1,7 @@
 UCI Heart Disease Modeling
 
 Project Overview
+Exploring and preprocessing clinical data to predict the presence of heart disease.
 
 ## Week 1: Data Fetching and Exploratory Data Analysis (EDA)
 
@@ -71,4 +72,12 @@ The dataset was divided into training and testing sets using stratified sampling
 - Stratification: `y`
 
 The class proportions were maintained across the original, training, and testing datasets.
+
+### 6. Preprocessing
+
+To avoid data leakage, imputers and the scaler were fitted on the training data only, then applied to the test data.
+
+- Median imputation for continuous features
+- Mode imputation for categorical features, including `ca` and `thal`
+- `StandardScaler` on `age`, `trestbps`, `chol`, `thalach` and `oldpeak`
 
