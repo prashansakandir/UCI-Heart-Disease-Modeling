@@ -58,7 +58,7 @@ Chest-pain category 4 (asymptomatic) is the most frequently represented category
 
 The strongest positive Pearson correlation among distinct feature pairs was observed between `oldpeak` and `slope`, with a correlation coefficient of approximately 0.58.
 
-This indicates a moderate positive association between their encoded values. Interpretation requires caution because `slope` is a categorical variable.
+This indicates a moderate positive association between their encoded values.
 
 ### 5. Train-Test Split
 
