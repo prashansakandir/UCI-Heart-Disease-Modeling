@@ -26,7 +26,7 @@ Missing values were identified in the following features:
 | `ca` | 4 |
 | `thal` | 2 |
 
-These missing values will be handled during preprocessing using an imputation strategy fitted on the training data.
+These missing values were handled during preprocessing using an imputation strategy fitted on the training data.
 
 ### 3. Exploratory Data Analysis
 
